@@ -1,4 +1,4 @@
-# Iris MLOps API
+# Iris MLOps API (Teaching Purpose)
 
 Production-style deployment of a machine learning model using the Iris dataset.
 
