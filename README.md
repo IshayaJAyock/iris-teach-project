@@ -94,6 +94,7 @@ render.yaml                       Render infrastructure as code
 Dockerfile                        Production container build
 docs/SYSTEM_DESIGN.md             Design and architecture rationale
 docs/IMPLEMENTATION_GUIDE.md      Step-by-step implementation guide
+docs/CODEBASE_WALKTHROUGH.md      File-by-file onboarding and deployment readiness guide
 MODEL_CARD.md                     Model card and operational notes
 ```
 
