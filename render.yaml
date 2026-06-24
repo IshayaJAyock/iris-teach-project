@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: iris-mlops-api
+    runtime: docker
+    plan: free
+    region: oregon
+    branch: main
+    autoDeploy: false
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: MODEL_PATH
+        value: /app/models/iris_classifier.joblib
+      - key: MODEL_METADATA_PATH
+        value: /app/models/model-metadata.json
+      - key: DRIFT_WINDOW_SIZE
+        value: 128
+      - key: MAX_BATCH_SIZE
+        value: 64
+
+previews:
+  generation: manual
+
